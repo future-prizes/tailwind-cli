@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+@theme {--font-faculty: faculty, sans-serif}
+
+@font-face {font-family: faculty;
+src: url(FacultyGlyphic-Regular.ttf)}
